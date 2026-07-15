@@ -1,0 +1,15 @@
+services:
+  depin-node:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - NODE_ID=node-local-test-001
+      - NODE_ROLE=generic
+      - METRICS_PORT=8080
+      - WORK_INTERVAL_SECONDS=5
+      - LATENCY_METHOD=tcp
+    volumes:
+      - ./keys:/app/keys
+      - ./credentials:/app/credentials:ro
+    restart: unless-stopped

@@ -1,0 +1,13 @@
+# Nomor versi sengaja TIDAK dikunci -- belum saya cek versi stabil
+# terbaru masing-masing paket hari ini. Kunci versinya sendiri
+# (misal lewat `pip freeze`) sebelum build image produksi.
+
+fastapi
+uvicorn[standard]
+pydantic
+cryptography
+python-dotenv
+base58
+psutil
+rfc8785
+numpy
